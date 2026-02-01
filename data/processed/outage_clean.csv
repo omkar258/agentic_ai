@@ -1,0 +1,3 @@
+outage_date,region,outage_count,outage_duration_hours
+2023-12-31,North,2,2
+2023-12-31,South,1,5

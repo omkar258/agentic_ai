@@ -1,0 +1,8 @@
+{
+  "records_processed": 4978,
+  "regions_standardized": ["North", "South"],
+  "flags": {
+    "negative_demand": 0,
+    "unknown_region": 3
+  }
+}

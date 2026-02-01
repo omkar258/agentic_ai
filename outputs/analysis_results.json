@@ -1,0 +1,28 @@
+{
+    "peak_demand": {
+        "value_mw": 520.0,
+        "date": "2023-12-31",
+        "hour": 19,
+        "region": "North"
+    },
+    "region_demand_summary": {
+        "North": {
+            "max_demand_mw": 520.0,
+            "average_demand_mw": 483.33
+        },
+        "South": {
+            "max_demand_mw": 310.0,
+            "average_demand_mw": 305.0
+        }
+    },
+    "outage_summary": {
+        "North": {
+            "outage_count": 2,
+            "total_duration_hours": 2.0
+        },
+        "South": {
+            "outage_count": 1,
+            "total_duration_hours": 5.0
+        }
+    }
+}

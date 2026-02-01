@@ -1,0 +1,9 @@
+{
+  "total_records": 5000,
+  "valid_records": 4978,
+  "flagged_records": 22,
+  "issues": {
+    "missing_region": 5,
+    "invalid_demand": 17
+  }
+}

@@ -1,0 +1,14 @@
+ENERGY DEMAND & OUTAGE DECISION SUPPORT REPORT
+--------------------------------------------------
+Peak electricity demand of 520.0 MW was observed on 2023-12-31 at 19:00 hours in the North region.
+
+Region-wise Demand Summary:
+- North region recorded a maximum demand of 520.0 MW with an average demand of 483.33 MW.
+- South region recorded a maximum demand of 310.0 MW with an average demand of 305.0 MW.
+
+Outage Analysis:
+- North region experienced 2 outage(s) with a total outage duration of 2.0 hours.
+- South region experienced 1 outage(s) with a total outage duration of 5.0 hours.
+
+Decision Insight:
+The North region faced the highest electricity demand but relatively shorter outages, indicating higher load stress with moderate reliability. The South region experienced fewer outages, however the outage duration was significantly longer, suggesting the need for focused reliability improvements in that region.
